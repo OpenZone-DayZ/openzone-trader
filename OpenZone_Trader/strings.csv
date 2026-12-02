@@ -139,7 +139,7 @@ STR_OZT_ADMIN_NO_THING,"Там, куди ви дивились, немає ре�
 STR_OZT_ADMIN_TAKEN,Ця річ уже торговець,This thing is a trader already
 STR_OZT_ADMIN_MAP_FIXED,"Річ мапи стоїть, як її поставила мапа: її не пересунути, не повернути й не вдягнути","A thing of the map stays as the map has it: it cannot be moved, turned or dressed"
 STR_OZT_NO_ACCESS,Цей торговець з вами не торгує,This trader does not deal with you
-# The OpenZone admin window's trader pages (VPP rework 2026-11-12, OpenZone_Trader_VPP).
+# The OpenZone admin window's trader pages (VPP rework 2026-11-12; scripts/5_Mission/VPP).
 STR_OZT_VPP_MOD,Торговець,Trader
 STR_OZT_VPP_PAGE_POINTS,Точки,Points
 STR_OZT_VPP_PAGE_GOODS,Товари,Goods

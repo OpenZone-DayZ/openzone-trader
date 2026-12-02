@@ -1,10 +1,10 @@
-probs: TraderProblems.html -> OpenZone_Trader_VPP/gui/layouts/ozt_vpp_probs.layout
+probs: TraderProblems.html -> OpenZone_Trader/gui/layouts/ozt_vpp_probs.layout
 design size 1360 x 230, measured again one, two and three steps of 240 x 160 larger
 widgets: 18; 0 of them the browser re-flows as the page grows (the rule keeps them as designed)
 
 FILES
-  OpenZone_Trader_VPP/gui/layouts/ozt_vpp_probs.layout
-  OpenZone_Trader_VPP/gui/layouts/ozt_vpp_prob_row.layout
+  OpenZone_Trader/gui/layouts/ozt_vpp_probs.layout
+  OpenZone_Trader/gui/layouts/ozt_vpp_prob_row.layout
 
 NAMED WIDGETS OF THE PAGE (FindAnyWidget)
   TrdProbsCounters  TextWidget (filled by script)

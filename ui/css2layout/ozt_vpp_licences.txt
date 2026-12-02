@@ -1,12 +1,12 @@
-licences: TraderLicences.dc.html -> OpenZone_Trader_VPP/gui/layouts/ozt_vpp_licences.layout
+licences: TraderLicences.dc.html -> OpenZone_Trader/gui/layouts/ozt_vpp_licences.layout
 design size 1360 x 812, measured again one, two and three steps of 240 x 160 larger
 widgets: 112; 2 of them the browser re-flows as the page grows (the rule keeps them as designed)
 
 FILES
-  OpenZone_Trader_VPP/gui/layouts/ozt_vpp_licences.layout
-  OpenZone_Trader_VPP/gui/layouts/ozt_vpp_licence_row.layout
-  OpenZone_Trader_VPP/gui/layouts/ozt_vpp_licence_online.layout
-  OpenZone_Trader_VPP/gui/layouts/ozt_vpp_licence_held.layout
+  OpenZone_Trader/gui/layouts/ozt_vpp_licences.layout
+  OpenZone_Trader/gui/layouts/ozt_vpp_licence_row.layout
+  OpenZone_Trader/gui/layouts/ozt_vpp_licence_online.layout
+  OpenZone_Trader/gui/layouts/ozt_vpp_licence_held.layout
 
 NAMED WIDGETS OF THE PAGE (FindAnyWidget)
   BtnTrdLcRefresh  ButtonWidget (parts: BtnTrdLcRefreshEdge, BtnTrdLcRefreshBg)

@@ -1,6 +1,6 @@
 // The admin's side of the traders (design §9.5 and §9.6): the section
 // `traders` of the core's admin registry, which the pages of the module TRADER
-// of the admin window (glue pbo OpenZone_Trader_VPP) talk to, and the three
+// of the admin window (scripts/5_Mission/VPP, compiled only with VPP) talk to, and the three
 // files in the core's file editor (cfg_get / cfg_set), which the structured
 // pages edit too (VPP rework 2026-11-12, design §4.3 and §5.6).
 //

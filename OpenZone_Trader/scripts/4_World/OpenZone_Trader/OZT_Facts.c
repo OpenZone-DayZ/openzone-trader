@@ -11,9 +11,9 @@ class OZT_Facts : OZ_AdminFactsProvider
         card.Id = "trader";
         card.Name = "#STR_OZT_VPP_MOD";
 
-        // Pages in the window come with the VPP glue of this repo.
+        // The pages in the window compile where VPP is loaded (scripts/5_Mission/VPP).
         card.Pages = 0;
-#ifdef OpenZone_Trader_VPP
+#ifdef AVPPAdminTools
         card.Pages = 1;
 #endif
 

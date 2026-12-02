@@ -1,6 +1,7 @@
 // What the admin section `traders` and the admin window's TRADER pages say to
-// each other (design §9.5). The section lives in this mod; the pages in the glue
-// pbo OpenZone_Trader_VPP. 3_Game, because both sides read it.
+// each other (design §9.5). The section lives in this mod, and so do the pages
+// (scripts/5_Mission/VPP, compiled only where VPP is loaded; until 2026-12-02 the
+// glue pbo OpenZone_Trader_VPP). 3_Game, because both sides read it.
 //
 // Ops: `list`; `place` with an OZT_AdminPlace; `adopt` with an OZT_AdminAdopt;
 // `move:<id>`, `turn:<id>`, `remove:<id>`, `outfit:<id>`, `respawn`; `set:<id>`

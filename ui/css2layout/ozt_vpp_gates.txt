@@ -1,26 +1,26 @@
-gates: TraderGates.dc.html -> OpenZone_Trader_VPP/gui/layouts/ozt_vpp_gates.layout
+gates: TraderGates.dc.html -> OpenZone_Trader/gui/layouts/ozt_vpp_gates.layout
 design size 1360 x 812, measured again one, two and three steps of 240 x 160 larger
 widgets: 433; 1 of them the browser re-flows as the page grows (the rule keeps them as designed)
 
 FILES
-  OpenZone_Trader_VPP/gui/layouts/ozt_vpp_gates.layout
-  OpenZone_Trader_VPP/gui/layouts/ozt_vpp_gates_group.layout
-  OpenZone_Trader_VPP/gui/layouts/ozt_vpp_gates_line.layout
-  OpenZone_Trader_VPP/gui/layouts/ozt_vpp_gates_linew.layout
-  OpenZone_Trader_VPP/gui/layouts/ozt_vpp_gates_sec.layout
-  OpenZone_Trader_VPP/gui/layouts/ozt_vpp_gates_cond.layout
-  OpenZone_Trader_VPP/gui/layouts/ozt_vpp_gates_add.layout
-  OpenZone_Trader_VPP/gui/layouts/ozt_vpp_gates_lockfoot.layout
-  OpenZone_Trader_VPP/gui/layouts/ozt_vpp_gates_disc.layout
-  OpenZone_Trader_VPP/gui/layouts/ozt_vpp_gates_inh.layout
-  OpenZone_Trader_VPP/gui/layouts/ozt_vpp_gates_discadd.layout
-  OpenZone_Trader_VPP/gui/layouts/ozt_vpp_gates_discfoot.layout
-  OpenZone_Trader_VPP/gui/layouts/ozt_vpp_gates_loop.layout
-  OpenZone_Trader_VPP/gui/layouts/ozt_vpp_gates_owner.layout
-  OpenZone_Trader_VPP/gui/layouts/ozt_vpp_gates_branch.layout
-  OpenZone_Trader_VPP/gui/layouts/ozt_vpp_gates_val.layout
-  OpenZone_Trader_VPP/gui/layouts/ozt_vpp_gates_sel.layout
-  OpenZone_Trader_VPP/gui/layouts/_demo_ozt_vpp_gates.layout
+  OpenZone_Trader/gui/layouts/ozt_vpp_gates.layout
+  OpenZone_Trader/gui/layouts/ozt_vpp_gates_group.layout
+  OpenZone_Trader/gui/layouts/ozt_vpp_gates_line.layout
+  OpenZone_Trader/gui/layouts/ozt_vpp_gates_linew.layout
+  OpenZone_Trader/gui/layouts/ozt_vpp_gates_sec.layout
+  OpenZone_Trader/gui/layouts/ozt_vpp_gates_cond.layout
+  OpenZone_Trader/gui/layouts/ozt_vpp_gates_add.layout
+  OpenZone_Trader/gui/layouts/ozt_vpp_gates_lockfoot.layout
+  OpenZone_Trader/gui/layouts/ozt_vpp_gates_disc.layout
+  OpenZone_Trader/gui/layouts/ozt_vpp_gates_inh.layout
+  OpenZone_Trader/gui/layouts/ozt_vpp_gates_discadd.layout
+  OpenZone_Trader/gui/layouts/ozt_vpp_gates_discfoot.layout
+  OpenZone_Trader/gui/layouts/ozt_vpp_gates_loop.layout
+  OpenZone_Trader/gui/layouts/ozt_vpp_gates_owner.layout
+  OpenZone_Trader/gui/layouts/ozt_vpp_gates_branch.layout
+  OpenZone_Trader/gui/layouts/ozt_vpp_gates_val.layout
+  OpenZone_Trader/gui/layouts/ozt_vpp_gates_sel.layout
+  OpenZone_Trader/gui/layouts/_demo_ozt_vpp_gates.layout
 
 NAMED WIDGETS OF THE PAGE (FindAnyWidget)
   TrdGtTitle  TextWidget (a caption: recolour only)

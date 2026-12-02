@@ -16,11 +16,9 @@ name = "openzone-trader"
 # OpenZone_TraderProbe        -- client + server stand tool of phase 0: scenes, the two
 #                                inventory dumps, the stand's wallet and notes.
 # OpenZone_TraderProbe_Bridge -- server only: the `ozt_probe` verb.
-# OpenZone_Trader_VPP         -- the module TRADER of the OpenZone admin window, a glue
-#                                pbo that hard-requires VPP Admin Tools and the core's
-#                                OpenZone_VPP. It joins `mods` on a stand that loads
-#                                both: elsewhere the server stops at the missing addon.
-#                                Its page layouts are built by declaring it for one call.
+# The module TRADER of the OpenZone window in VPP Admin Tools lives in OpenZone_Trader
+# itself (scripts/5_Mission/VPP, gui/layouts/ozt_vpp_*) and compiles only where VPP is
+# loaded (#ifdef AVPPAdminTools); until 2026-12-02 it was the glue pbo OpenZone_Trader_VPP.
 # OpenZone_Trader_TraderPlus  -- the TraderPlus bank as money (provider id `traderplus`),
 #                                a glue pbo that hard-requires TraderPlus's banking pbo.
 #                                It joins `mods`, and TraderPlus the stand's extra mods,
@@ -29,16 +27,16 @@ name = "openzone-trader"
 #                                research mod. It joins `mods`, and the research mod
 #                                the stand's extra mods, for a run that tries it.
 # Since 2026-11-12 this stand loads VPP Admin Tools and TraderPlus from Steam's content
-# folder (dayz-mcp.local.toml), so both glues are in `mods`; a machine without them
-# takes them out again.
-mods = ["OpenZone_Trader", "OpenZone_Trader_VPP", "OpenZone_Trader_TraderPlus", "OpenZone_Trader_Bridge", "OpenZone_TraderProbe", "OpenZone_TraderProbe_Bridge"]
+# folder (dayz-mcp.local.toml), so the TraderPlus glue is in `mods`; a machine without
+# TraderPlus takes it out again.
+mods = ["OpenZone_Trader", "OpenZone_Trader_TraderPlus", "OpenZone_Trader_Bridge", "OpenZone_TraderProbe", "OpenZone_TraderProbe_Bridge"]
 # The layout generator reads the series' design tokens from the core, so the
 # trade screen wears the same palette and type as the PDA and the research tree.
 # The trader's own file is laid over it: the few colours and sizes a trade
 # screen has and the PDA does not.
 tokens = ["../openzone-core/ui/tokens.json", "ui/tokens.json"]
 # The css2layout demos (`_demo_*.layout`, ignored by git) are written beside the pages they
-# show, inside OpenZone_Trader_VPP; the game never loads them, so they stay out of the pbo.
+# show, in OpenZone_Trader/gui/layouts; the game never loads them, so they stay out of the pbo.
 # `exclude` replaces the MCP's default list, which is repeated here; `stage` packs a copy
 # without them instead of refusing the build.
 exclude = [".git", "*.blend", "*.blend1", ".gitignore", ".gitattributes", "README.md", "*.ps1", "_demo_*.layout"]

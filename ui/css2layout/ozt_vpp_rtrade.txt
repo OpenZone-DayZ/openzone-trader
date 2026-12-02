@@ -1,16 +1,16 @@
-rtrade: ResearchTrade.dc.html -> OpenZone_Trader_VPP/gui/layouts/ozt_vpp_rtrade.layout
+rtrade: ResearchTrade.dc.html -> OpenZone_Trader/gui/layouts/ozt_vpp_rtrade.layout
 design size 1360 x 812, measured again one, two and three steps of 240 x 160 larger
 widgets: 169; 1 of them the browser re-flows as the page grows (the rule keeps them as designed)
 
 FILES
-  OpenZone_Trader_VPP/gui/layouts/ozt_vpp_rtrade.layout
-  OpenZone_Trader_VPP/gui/layouts/ozt_vpp_rtrade_node.layout
-  OpenZone_Trader_VPP/gui/layouts/ozt_vpp_rtrade_cardhead.layout
-  OpenZone_Trader_VPP/gui/layouts/ozt_vpp_rtrade_item.layout
-  OpenZone_Trader_VPP/gui/layouts/ozt_vpp_rtrade_cardfoot.layout
-  OpenZone_Trader_VPP/gui/layouts/ozt_vpp_rtrade_gap.layout
-  OpenZone_Trader_VPP/gui/layouts/ozt_vpp_rtrade_who.layout
-  OpenZone_Trader_VPP/gui/layouts/ozt_vpp_rtrade_chip.layout
+  OpenZone_Trader/gui/layouts/ozt_vpp_rtrade.layout
+  OpenZone_Trader/gui/layouts/ozt_vpp_rtrade_node.layout
+  OpenZone_Trader/gui/layouts/ozt_vpp_rtrade_cardhead.layout
+  OpenZone_Trader/gui/layouts/ozt_vpp_rtrade_item.layout
+  OpenZone_Trader/gui/layouts/ozt_vpp_rtrade_cardfoot.layout
+  OpenZone_Trader/gui/layouts/ozt_vpp_rtrade_gap.layout
+  OpenZone_Trader/gui/layouts/ozt_vpp_rtrade_who.layout
+  OpenZone_Trader/gui/layouts/ozt_vpp_rtrade_chip.layout
 
 NAMED WIDGETS OF THE PAGE (FindAnyWidget)
   TrdRsSub  TextWidget (filled by script)

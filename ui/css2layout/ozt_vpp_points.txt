@@ -1,13 +1,13 @@
-points: TraderPoints.dc.html -> OpenZone_Trader_VPP/gui/layouts/ozt_vpp_points.layout
+points: TraderPoints.dc.html -> OpenZone_Trader/gui/layouts/ozt_vpp_points.layout
 design size 1360 x 812, measured again one, two and three steps of 240 x 160 larger
 widgets: 309; 3 of them the browser re-flows as the page grows (the rule keeps them as designed)
 
 FILES
-  OpenZone_Trader_VPP/gui/layouts/ozt_vpp_points.layout
-  OpenZone_Trader_VPP/gui/layouts/ozt_vpp_point_row.layout
-  OpenZone_Trader_VPP/gui/layouts/ozt_vpp_point_cat.layout
-  OpenZone_Trader_VPP/gui/layouts/ozt_vpp_point_cond.layout
-  OpenZone_Trader_VPP/gui/layouts/ozt_vpp_point_wear.layout
+  OpenZone_Trader/gui/layouts/ozt_vpp_points.layout
+  OpenZone_Trader/gui/layouts/ozt_vpp_point_row.layout
+  OpenZone_Trader/gui/layouts/ozt_vpp_point_cat.layout
+  OpenZone_Trader/gui/layouts/ozt_vpp_point_cond.layout
+  OpenZone_Trader/gui/layouts/ozt_vpp_point_wear.layout
 
 NAMED WIDGETS OF THE PAGE (FindAnyWidget)
   BtnTrdRefresh  ButtonWidget (parts: BtnTrdRefreshEdge, BtnTrdRefreshBg)

@@ -1,12 +1,12 @@
-stock: TraderStock.dc.html -> OpenZone_Trader_VPP/gui/layouts/ozt_vpp_stock.layout
+stock: TraderStock.dc.html -> OpenZone_Trader/gui/layouts/ozt_vpp_stock.layout
 design size 1360 x 812, measured again one, two and three steps of 240 x 160 larger
 widgets: 143; 0 of them the browser re-flows as the page grows (the rule keeps them as designed)
 
 FILES
-  OpenZone_Trader_VPP/gui/layouts/ozt_vpp_stock.layout
-  OpenZone_Trader_VPP/gui/layouts/ozt_vpp_stock_point.layout
-  OpenZone_Trader_VPP/gui/layouts/ozt_vpp_stock_cat.layout
-  OpenZone_Trader_VPP/gui/layouts/ozt_vpp_stock_row.layout
+  OpenZone_Trader/gui/layouts/ozt_vpp_stock.layout
+  OpenZone_Trader/gui/layouts/ozt_vpp_stock_point.layout
+  OpenZone_Trader/gui/layouts/ozt_vpp_stock_cat.layout
+  OpenZone_Trader/gui/layouts/ozt_vpp_stock_row.layout
 
 NAMED WIDGETS OF THE PAGE (FindAnyWidget)
   BtnTrdSkRefresh  ButtonWidget (parts: BtnTrdSkRefreshEdge, BtnTrdSkRefreshBg)

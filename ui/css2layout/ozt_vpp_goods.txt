@@ -1,12 +1,12 @@
-goods: TraderGoods.dc.html -> OpenZone_Trader_VPP/gui/layouts/ozt_vpp_goods.layout
+goods: TraderGoods.dc.html -> OpenZone_Trader/gui/layouts/ozt_vpp_goods.layout
 design size 1360 x 812, measured again one, two and three steps of 240 x 160 larger
 widgets: 175; 1 of them the browser re-flows as the page grows (the rule keeps them as designed)
 
 FILES
-  OpenZone_Trader_VPP/gui/layouts/ozt_vpp_goods.layout
-  OpenZone_Trader_VPP/gui/layouts/ozt_vpp_goods_cat.layout
-  OpenZone_Trader_VPP/gui/layouts/ozt_vpp_goods_row.layout
-  OpenZone_Trader_VPP/gui/layouts/ozt_vpp_goods_part.layout
+  OpenZone_Trader/gui/layouts/ozt_vpp_goods.layout
+  OpenZone_Trader/gui/layouts/ozt_vpp_goods_cat.layout
+  OpenZone_Trader/gui/layouts/ozt_vpp_goods_row.layout
+  OpenZone_Trader/gui/layouts/ozt_vpp_goods_part.layout
 
 NAMED WIDGETS OF THE PAGE (FindAnyWidget)
   TrdGdSub  TextWidget (filled by script)
